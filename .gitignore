@@ -1,0 +1,9 @@
+.runtime/
+runs/
+__pycache__/
+.env
+.env.*
+dist/
+**/bin/
+**/obj/
+*.user
